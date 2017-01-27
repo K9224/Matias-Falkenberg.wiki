@@ -1,6 +1,6 @@
 # Persoona 1
 
-![](https://static.naamapalmu.com/files/x0/big/hksh8bts.jpg =200x50)
+![](https://static.ylilauta.org/files/r1/orig/vdm4zih8/niin%20l%C3%A4ski%20%C3%A4ij%C3%A4%20t%C3%A4%C3%A4%20samuli%20edelmann.jpg)
 
   * Garrosh Bullscream
   * Garrosh on 27-vuotias kuudennen vuoden ICT-alan opiskelija 
