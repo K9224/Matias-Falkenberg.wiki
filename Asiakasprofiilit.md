@@ -1,6 +1,6 @@
 # Persoona 1
 
-![](https://static.naamapalmu.com/files/x0/big/hksh8bts.jpg 300x300)
+![](https://static.naamapalmu.com/files/x0/big/hksh8bts.jpg {width=300px height=300px})
 
   * Garrosh Bullscream
   * Garrosh on 27-vuotias kuudennen vuoden ICT-alan opiskelija 
