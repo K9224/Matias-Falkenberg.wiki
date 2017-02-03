@@ -4,7 +4,7 @@
 
   * Eemeli Cunttunen
   * Eemeli on 27-vuotias kuudennen vuoden ICT-alan opiskelija 
-  * Hän on kehonrakentaja, jota ei koulu paljoa kiinnosta. Lähti kouluun helpon netflix-tyyppisen rahan takia, mutta tajusi ettei asia niin yksinkertaista ole.
+  * Eemeli , jota ei koulu paljoa kiinnosta. Lähti kouluun helpon netflix-tyyppisen rahan takia, mutta tajusi ettei asia niin yksinkertaista ole.
 
   * Arvo: Uskalikot, vaikuttajat
 
@@ -15,18 +15,18 @@ Mahdollinen asiakas
 
 ### Välineet ja vehkeet:
 
-Töissä käytössä monipuoliset tietotekniset välineet. Kotona paljon viihde-elektroniikkaa joissa käytetään suoratoistopalveluita. Harrastusmielessä on tehnyt myös joitain kotiautomaatiosovelluksia
+Kotona paljon viihde-elektroniikkaa joissa käytetään suoratoistopalveluita.
 
 
 
 # Persoona 2
 
-![](https://openclipart.org/image/300px/svg_to_png/315/TheresaKnott-worldlabel-ladyface.png&disposition=attachment)
+![](http://666kb.com/i/bmdmzp3zsj3h3xij3.bmp)
 
 ## Persoona
 
   * Tero-Esa Kassinen
-  * Tero-Esa on logistiikan insinööriopsikelija, joka harrastaa monipuolista liikuntaa, joka vaatii häneltä todellista venymistä. 
+  * Tero-Esa on logistiikan insinööriopsikelija. Tero-Esa harrastaa monipuolista liikuntaa, joka vaatii häneltä todellista venymistä. 
 
   * Arvo: Avoin etsijä
 
@@ -74,7 +74,8 @@ Käytössä yleensä kannettava tietokone (PC)
 
 Esteri 
 
-Esteri on 20-vuotias elämänkoululainen.
+Esteri on 30-vuotias elämänkoululainen. Hän harrastaa koiransa kanssa agilitia ja juo viikonloput. 4 Lapsen äiti.
+
 Arvo: uskalikko
 
 
@@ -93,12 +94,11 @@ Vehkeet kunnossa!
 
 ### Persoona
 
-Maija Laatikka
-Maija on 34-vuotias 
-tilapalveluasiantuntija 
-Latopolis Oy tilapalvelu-
-yhtiössä. Maija asuu Jyväskylässä harrastaa rivitanssia ja viinin tekoa, joista julkaisee blogia. 
-Vapaa-ajallaan hän myös lenkittää naapurien koira, koska omistajat ovat vanhoja ihmisiä-
+Maisa Laatikko
+Maisa on 25-vuotias 
+blogin pitäjä. Maisa asuu Jyväskylässä harrastaa rivitanssia ja viinin tekoa, joista julkaisee blogia. 
+Vapaa-ajallaan hän myös lenkittää naapurien koiraa, koska omistajat ovat vanhoja ihmisiä.
+Kirjoittaa blogia ja kerjää tykkäyksiä sosiaalisessa mediassa.
 
 Arvo: Sijoittuu arvokeskiöön
 
