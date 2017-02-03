@@ -45,7 +45,7 @@ Googlen käyttö ja dokumenttien kirjoittelu sujuu. Puhelin aplikaatioita tarpee
 
 # Persoona 3
 
-![](https://openclipart.org/image/300px/svg_to_png/201539/diamonds-and-money.png&disposition=attachment)
+![](https://i.ytimg.com/vi/Kn2ECi_UMxc/hqdefault.jpg)
 
 ### Persoona
 
