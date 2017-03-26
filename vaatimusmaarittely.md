@@ -40,7 +40,7 @@ Eemeli Cunttunen, opiskelija, on Tehnyt opinnäytetyönsä ja palauttaa työnsä
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
 
-[Profiilikuvaukset](Asiakas
+[Profiilikuvaukset](Asiakasprofiilit)
 
 ## Sidosryhmäkuva (Stakeholder map)
 
