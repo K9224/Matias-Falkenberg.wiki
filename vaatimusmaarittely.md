@@ -44,7 +44,7 @@ Eemeli Cunttunen, opiskelija, on Tehnyt opinnäytetyönsä ja palauttaa työnsä
 
 ## Sidosryhmäkuva (Stakeholder map)
 
-![](http://imgur.com/hrCWH3l)
+![](http://i.imgur.com/hrCWH3l.png)
 
 ## Asiakaspolku (Customer Journey)
 
