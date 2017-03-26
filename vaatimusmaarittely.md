@@ -46,7 +46,7 @@ Eemeli Cunttunen, opiskelija, on Tehnyt opinnäytetyönsä ja palauttaa työnsä
 
 
 
-![](sidosryhma.xml)
+![](http://imgur.com/a/k4fk8)
 
 ## Asiakaspolku (Customer Journey)
 
