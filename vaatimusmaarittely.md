@@ -44,7 +44,7 @@ Eemeli Cunttunen, opiskelija, on Tehnyt opinnäytetyönsä ja palauttaa työnsä
 
 ## Sidosryhmäkuva (Stakeholder map)
 
-![](http://imgur.com/hrCWH3l)
+![asd](http://imgur.com/hrCWH3l)
 
 ## Asiakaspolku (Customer Journey)
 
@@ -275,4 +275,3 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 | - | -  | - | 
 | - | -  | - | 
 | - | -  | - | 
-
