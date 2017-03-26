@@ -46,7 +46,7 @@ Eemeli Cunttunen, opiskelija, on Tehnyt opinnäytetyönsä ja palauttaa työnsä
 
 
 
-![](https://www.draw.io/#HK9224%2FMatias-Falkenberg%2Fmaster%2Fsidosryhma.xml)
+![](sidosryhma.xml)
 
 ## Asiakaspolku (Customer Journey)
 
