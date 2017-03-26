@@ -28,11 +28,11 @@ Tilaaja on pyytänyt automatisoidun opinnäytetön tarkastukseen olevan työkalu
 
 ### Vaatimusmäärittelytyön tilaaja
 
-Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, 
+Kyberturvallisuuslinjan koulutusvastaava Karo Saharinen.
 
 ### Vaatimusmäärittelyn toimittaja
 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
+Matias Falkenberg K9224.
 
 ## Asiakastarina
 
