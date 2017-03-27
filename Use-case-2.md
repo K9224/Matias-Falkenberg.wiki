@@ -2,7 +2,7 @@ Opinnäytetyön arviointi.
 
 Vertaisarvostelija sekä molemmat arvostelijaopettajat arvioivat opinnäytetyön.
 
-![]()
+![](http://i.imgur.com/X8YcPqd.png)
 
 Laatija: Matias Falkenberg. K9224.
 
