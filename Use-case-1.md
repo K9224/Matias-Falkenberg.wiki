@@ -2,7 +2,7 @@
 
 Opiskelija palauttaa ensimmäisen versionsa opinnäytetyöstä.
 
-![](http://i.imgur.com/KdchU6C.png)
+![](http://i.imgur.com/lIYq3du.png)
 
 Laatija: Matias Falkenberg.
 
