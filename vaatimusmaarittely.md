@@ -58,7 +58,7 @@ General use case 1.
 ![](http://i.imgur.com/jNMm4uT.png)
 
 General use case 2.
-![]()
+![](http://i.imgur.com/RrBwiyM.png)
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
