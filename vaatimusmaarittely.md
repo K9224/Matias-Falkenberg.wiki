@@ -57,6 +57,10 @@ Eemeli Cunttunen, opiskelija, on Tehnyt opinnäytetyönsä ja palauttaa työnsä
 General use case 1.
 ![](http://i.imgur.com/jNMm4uT.png)
 
+
+***
+
+
 General use case 2.
 ![](http://i.imgur.com/RrBwiyM.png)
 
@@ -238,3 +242,7 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 | - | -  | - | 
 | - | -  | - | 
 | - | -  | - | 
+
+***
+
+***
