@@ -30,10 +30,6 @@ Poikkeukset
 
 Opinnäytetyön arvostelu on alkanut.
 
-Muut vaatimukset.
+Muut vaatimukset: Kuittaksessa ei saa mennä kauaa.
 
-      Kuittaksessa ei saa mennä kauaa.
-
-Käyttötiheys
-
-      Prosessi toistuu, kunnes opinnäytetyö on saatu lopulliseen muotoonsa ohjeiden mukaisesti.
+Käyttötiheys: Prosessi toistuu, kunnes opinnäytetyö on saatu lopulliseen muotoonsa ohjeiden mukaisesti.
