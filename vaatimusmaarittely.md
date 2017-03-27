@@ -54,9 +54,11 @@ Eemeli Cunttunen, opiskelija, on Tehnyt opinnäytetyönsä ja palauttaa työnsä
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
-
+General use case 1.
 ![](http://i.imgur.com/jNMm4uT.png)
 
+General use case 2.
+![]()
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
