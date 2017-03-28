@@ -106,10 +106,8 @@ General use case 2.
 * Käyttöliittymä selkeä ja helppokäyttöinen.
 
 ## Palvelu MockUp-prototyyppi
+
 [MockUp-prototyyppi](https://www.fluidui.com/editor/live/preview/p_ZmqygFATfdATWQewFsxkhcn3Kx7sQyru)
-
-![](https://openclipart.org/image/800px/svg_to_png/236916/1452485143.png&disposition=attachment)
-
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 
