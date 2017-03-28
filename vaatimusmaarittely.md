@@ -115,8 +115,8 @@ qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non
 incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
 quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
 
-| Ominaisuus | Prioriteetti | Muuta |
-| :-: | :-: | :-: |
+| Ominaisuus |
+| :-: |
 | [Ominaisuus 1](Ominaisuus-1) |
 | [Ominaisuus 2](Ominaisuus-2) |
 | [Ominaisuus 3](Ominaisuus-3) |
