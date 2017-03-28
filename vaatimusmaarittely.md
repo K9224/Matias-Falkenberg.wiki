@@ -74,6 +74,8 @@ Eemeli Cunttunen, opiskelija, on Tehnyt opinnäytetyönsä ja palauttaa työnsä
 * Koulutusvastaava pystyy muokkaamaan arvioiden ja vertaisarvijoijan tietoja, jos eivät jostain syystä kykenekkään osallistumaan.
 * Työ pitää pystyä poistamaan järjestelmästä tarvittaessa.
 * Työ täytyy pystyä lukemaan järjestelmästä ilman lataamista.
+* Sovelluksen tulee hyväksyä opiskelijoilta tiedostoina vain dokumentteja.
+* Arvosanojen keskiarvo kahden desimaalin tarkkuudella.
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
