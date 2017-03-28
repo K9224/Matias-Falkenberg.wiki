@@ -10,7 +10,7 @@ Testataan kuinka montaa samanaikaista sisäänkirjausta järjestelmä kestää.
 
 ### Testin tavoite
 
-Saada ruuhkanhallinta toimivaksi.
+Estettyä ruuhkautuminen.
 
 ## Alkutilanne (Pre-state)
 
