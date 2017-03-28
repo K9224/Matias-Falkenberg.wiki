@@ -33,4 +33,5 @@ Missä vaiheessa palvelu on täysin tukkoutunut.
 ## Testin "tuomio"/tulos (Pass/Fail Criteria):
 
 Pass: Sisään kirjautuneiden määrä on saavutettu määrä, ja järjestelmä toimii moitteettomasti ruuhkasta huolimatta
+
 Fail: Järjestelmä tukkoutuu vähemmästä määrästä, kun tarkoitus olisi samaan aikaan saada kirjattua sisään henkilöitä.
