@@ -1,4 +1,4 @@
-### Testitapaus ID  : TCID1234
+### Testitapaus ID  : 2
 
   * Testitapauksen suunnittelija: Matias Falkenberg
   * Testitapauksen hyväksyjä: -
