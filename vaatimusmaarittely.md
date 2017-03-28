@@ -111,6 +111,8 @@ Eemeli Cunttunen, opiskelija, on Tehnyt opinnäytetyönsä ja palauttaa työnsä
 
 ### Touchpoint
 
+![](http://i.imgur.com/g8yVEDd.png)
+
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 
 
@@ -119,7 +121,6 @@ Eemeli Cunttunen, opiskelija, on Tehnyt opinnäytetyönsä ja palauttaa työnsä
 | [Ominaisuus 1](Ominaisuus-1) |
 | [Ominaisuus 2](Ominaisuus-2) |
 | [Ominaisuus 3](Ominaisuus-3) |
-|
 
 
 # Testauksen vaatimukset (Testing requirements)
