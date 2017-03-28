@@ -4,6 +4,10 @@
   * Testitapauksen hyväksyjä: -
   * Luontipvm : 28.3.2017
 
+### Päivityshistoria
+
+Versio 1 - 28.3.2017 testitapaus luotu
+
 ### Testin kuvaus
 
 Oppilas pystyy muuttamaan vertaisarvostelijan tietoja, vertaisen vaihtuessa.
