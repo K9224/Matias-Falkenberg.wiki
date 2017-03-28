@@ -145,10 +145,4 @@ Eemeli Cunttunen, opiskelija, on Tehnyt opinnäytetyönsä ja palauttaa työnsä
 |:-:|:-:|:-:|:-:| 
 | Id0 | Wikipedia | Vaatimusmäärittely |   https://fi.wikipedia.org/wiki/Ohjelmiston_vaatimusm%C3%A4%C3%A4rittely
 - | 
-| - | -  | - | 
-| - | -  | - | 
-| - | -  | - | 
 
-***
-
-***
