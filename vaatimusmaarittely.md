@@ -66,7 +66,6 @@ Eemeli Cunttunen, opiskelija, on Tehnyt opinnäytetyönsä ja palauttaa työnsä
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
-
 * Palvelu hyödyntää Jamk:in tunnuksia.
 * Tallennus mahdollisuus myöhempää jatkamista varten
 * Tulee ilmoittaa, jos tarkastusta ei tule tietyssä ajassa, ettei työ jää roikkumaan.
@@ -82,6 +81,7 @@ Eemeli Cunttunen, opiskelija, on Tehnyt opinnäytetyönsä ja palauttaa työnsä
 * Täytyy toimia Jamkin verkon ulkopuolella.
 * Täytyy päästä Jamkin tietokantaan.
 * Ilmoittaa osallisille muutoksista, esim. sähköpostitse.
+* Täytyy pystyä vaihtamaan kieltä
 
 ### Suorituskyky? (Performance)
 
