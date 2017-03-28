@@ -109,7 +109,7 @@ Eemeli Cunttunen, opiskelija, on Tehnyt opinnäytetyönsä ja palauttaa työnsä
 
 [MockUp-prototyyppi](https://www.fluidui.com/editor/live/preview/p_ZmqygFATfdATWQewFsxkhcn3Kx7sQyru)
 
-###Touchpoint
+### Touchpoint
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
 
