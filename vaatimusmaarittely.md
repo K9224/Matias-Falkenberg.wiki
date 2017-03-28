@@ -131,8 +131,8 @@ Eemeli Cunttunen, opiskelija, on Tehnyt opinnäytetyönsä ja palauttaa työnsä
 
 | Id | Vaatimuksen kuvaus | kategoria |
 |:-:|:-:|:-:|
-| PRF1 | [Ruuhkanhallinta](Test-1) | Suorituskyky |
-| FR1 | [Kuittaus](Test-2) | Toiminnallinen vaatimus |
+| PRF1 | [Ruuhkanhallinta](Testi-1) | Suorituskyky |
+| FR1 | [Kuittaus](Testi-2) | Toiminnallinen vaatimus |
 | FR2 | [Opiskelija muuttaa tietoja](Testi-3) | Toiminnallinen vaatimus |
 | FR3 | [opinnäytetyön poisto](Testi-4) | Toiminnallinen vaatimus |
 | NFR1 | [Selaimet](Testi-5) | Ei toiminnalliset vaatimukset |
