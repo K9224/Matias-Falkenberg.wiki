@@ -16,6 +16,12 @@ Testataan kuinka montaa samanaikaista sisäänkirjausta järjestelmä kestää.
 
 Estettyä ruuhkautuminen.
 
+### Lähde testille.
+
+Järestelmässä voi olla monta samainaikaista käyttäjää.
+
+* Suorituskyky.
+
 ## Alkutilanne (Pre-state)
 
 Ilman minkäänlaista liikennettä ja erillisessä verkossa, poissa julkisesta käytöstä.
