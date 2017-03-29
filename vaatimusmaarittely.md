@@ -64,16 +64,16 @@ Eemeli Cunttunen, opiskelija, on Tehnyt opinnäytetyönsä ja palauttaa työnsä
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 |:-:|
-| Palvelu hyödyntää Jamk:in tunnuksia.|
-| Tallennus mahdollisuus myöhempää jatkamista varten.|
-| Tulee ilmoittaa, jos tarkastusta ei tule tietyssä ajassa, ettei työ jää roikkumaan|
-| Opiskelijan tulee antaa opinnäytetyön tilaajan tiedot|
-| Opiskelijan tulee antaa vertaisarvioijan tiedot.|
-| Koulutusvastaava pystyy muokkaamaan arvioiden ja vertaisarvijoijan tietoja, jos eivät jostain syystä kykenekkään osallistumaan.|
-|Työ pitää pystyä poistamaan järjestelmästä tarvittaessa.|
-| Työ täytyy pystyä lukemaan järjestelmästä ilman lataamista.|
-| Sovelluksen tulee hyväksyä opiskelijoilta tiedostoina vain dokumentteja.|
-| Arvosanojen keskiarvo kahden desimaalin tarkkuudella.|
+| Palvelu hyödyntää Jamk:in tunnuksia. |
+| Tallennus mahdollisuus myöhempää jatkamista varten. |
+| Tulee ilmoittaa, jos tarkastusta ei tule tietyssä ajassa, ettei työ jää roikkumaan |
+| Opiskelijan tulee antaa opinnäytetyön tilaajan tiedot |
+| Opiskelijan tulee antaa vertaisarvioijan tiedot. |
+| Koulutusvastaava pystyy muokkaamaan arvioiden ja vertaisarvijoijan tietoja, jos eivät jostain syystä kykenekkään osallistumaan. |
+|Työ pitää pystyä poistamaan järjestelmästä tarvittaessa. |
+| Työ täytyy pystyä lukemaan järjestelmästä ilman lataamista. |
+| Sovelluksen tulee hyväksyä opiskelijoilta tiedostoina vain dokumentteja. |
+| Arvosanojen keskiarvo kahden desimaalin tarkkuudella. |
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
