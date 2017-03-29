@@ -4,7 +4,7 @@
 ## Sisällysluettelo
 
 * [Asiakastarina](#asiakastarina)
-* [Sidosryhmät ja profiilikuvaukset](#sidosryhmät(stakeholders)-ja-sidosryhmät)
+* [Sidosryhmät ja profiilikuvaukset](#sidosryhmät-(stakeholders)-ja-sidosryhmät-(profile-descriptions))
 * [Sidosryhmäkuva]()
 * [Asiakaspolku]()
 * [Yleinen käyttötapaus]()
