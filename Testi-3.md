@@ -16,6 +16,12 @@ Oppilas pystyy muuttamaan vertaisarvostelijan tietoja, vertaisen vaihtuessa.
 
 Oppilas pystyy onnistuneesti vaihtamaan tietoja, jos esim. vertaiselle käy jotain, eikä voi enää osallistua arvosteluun.
 
+### Lähde testille.
+
+Jos joutuu vaihtamaan vertaisarvostelijan tietoja, jos ei vertainen voi enää osallistua jostain syystä.
+
+* TV10 - Opiskelija pystyy muuttamaan vertaisen tietoja.
+
 ### Alkutilanne (Pre-state): 
 
 * Muokattavat tiedot järjestelmässä.
