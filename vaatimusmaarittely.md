@@ -78,12 +78,13 @@ Eemeli Cunttunen, opiskelija, on Tehnyt opinnäytetyönsä ja palauttaa työnsä
 | TV9 | Arvosanojen keskiarvo kahden desimaalin tarkkuudella. |
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
-
-* Täytyy toimia kaikilla selaimilla.
-* Täytyy toimia Jamkin verkon ulkopuolella.
-* Täytyy päästä Jamkin tietokantaan.
-* Ilmoittaa osallisille muutoksista, esim. sähköpostitse.
-* Täytyy pystyä vaihtamaan kieltä
+| ID | |
+|:-:|:-:|
+| ETV1 | Täytyy toimia kaikilla selaimilla. |
+| ETV2 | Täytyy toimia Jamkin verkon ulkopuolella. |
+| ETV3 | Täytyy päästä Jamkin tietokantaan. |
+| ETV4 | Ilmoittaa osallisille muutoksista, esim. sähköpostitse. |
+| ETV5 | Täytyy pystyä vaihtamaan kieltä. |
 
 ### Suorituskyky? (Performance)
 
