@@ -1,4 +1,4 @@
-TTOS0100 Kurssin harjoitustyö HT0
+TTOS0100 Kurssin harjoitustyö HT3
 
 Tämä on harjoitustyön etusivu
 
@@ -7,7 +7,7 @@ Tämä on harjoitustyön etusivu
 # XXXX-palvelun vaatimusmäärittely
 
 
-![](https://openclipart.org/image/300px/svg_to_png/38449/58294main-The.Brain.in.Space-page-111-experiment-3d-2.png&disposition=attachment)
+![](http://i.imgur.com/oHsRzOA.png)
 
 
 ### Tiedot
