@@ -16,6 +16,12 @@ Toimii kaikilla selaimilla.
 
 Toimii samalla tavalla kaikilla selaimilla.
 
+### Lähde testille.
+
+Oletettavasti kaikki eivät käytä samaa selainta.
+
+* ETV1 - Täytyy toimia kaikilla selaimilla.
+
 ### Alkutilanne (Pre-state): 
 
 * Yleisimmät selaimet käyttövalmiina.
