@@ -76,6 +76,7 @@ Eemeli Cunttunen, opiskelija, on Tehnyt opinnäytetyönsä ja palauttaa työnsä
 | TV7 | Työ täytyy pystyä lukemaan järjestelmästä ilman lataamista. |
 | TV8 | Sovelluksen tulee hyväksyä opiskelijoilta tiedostoina vain dokumentteja. |
 | TV9 | Arvosanojen keskiarvo kahden desimaalin tarkkuudella. |
+| TV10 | Opiskelija pystyy muuttamaan vertaisen tietoja. |
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 | ID | |
