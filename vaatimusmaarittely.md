@@ -6,7 +6,7 @@
 * [Asiakastarina](#asiakastarina)
 * [Sidosryhmät ja profiilikuvaukset](#sidosryhmaet-(stakeholders)-ja-profiilikuvaukset-(profile-descriptions))
 * [Sidosryhmäkuva](#sidosryhmaekuva-(stakeholder-map))
-* [Asiakaspolku]()
+* [Asiakaspolku](#asiakaspolku)
 * [Yleinen käyttötapaus]()
 * [Yleiset toiminnalliset vaatimukset]()
 * [Yleiset ei-toiminnalliset vaatimukset]()
