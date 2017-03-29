@@ -4,8 +4,8 @@
 ## Sisällysluettelo
 
 * [Asiakastarina](#asiakastarina)
-* [Sidosryhmät ja profiilikuvaukset](#sidosryhmät-(stakeholders)-ja-profiilikuvaukset-(profile-descriptions))
-* [Sidosryhmäkuva](#Sidosryhmäkuva-(Stakeholder-map))
+* [Sidosryhmät ja profiilikuvaukset](#sidosryhmaet-(stakeholders)-ja-profiilikuvaukset-(profile-descriptions))
+* [Sidosryhmäkuva](#sidosryhmaekuva-(stakeholder-map))
 * [Asiakaspolku]()
 * [Yleinen käyttötapaus]()
 * [Yleiset toiminnalliset vaatimukset]()
