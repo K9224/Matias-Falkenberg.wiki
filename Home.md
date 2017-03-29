@@ -13,5 +13,5 @@ Tämä on harjoitustyön etusivu
 ### Tiedot
 
 * Slack: K9224 / github: K9224
-* Versionumero 0.1
+* Versionumero 1
 * [Linkki vaatimusmäärittelyyn](vaatimusmaarittely)
