@@ -14,7 +14,13 @@ Poistaa opinnäytetyö järjestelmästä.
 
 ### Testin tavoite
 
-Onnistuuko poistaminen esim. opiskelijalta
+Onnistuuko poistaminen esim. opiskelijalta.
+
+### Lähde testille.
+
+Jos työn jollekin versiolle esimerkiksi ei ole enää käyttöä ja se pitäisi poistaa.
+
+* TV6 - Työ pitää pystyä poistamaan järjestelmästä tarvittaessa.
 
 ### Alkutilanne (Pre-state): 
 
