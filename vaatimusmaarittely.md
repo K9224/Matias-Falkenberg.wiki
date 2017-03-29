@@ -88,26 +88,30 @@ Eemeli Cunttunen, opiskelija, on Tehnyt opinnäytetyönsä ja palauttaa työnsä
 | ETV5 | Täytyy pystyä vaihtamaan kieltä. |
 
 ### Suorituskyky? (Performance)
-
-* Toimittava hyvin myös huonommilla alustoilla.
-* Toimittava ilman suurempia viiveitä.
+| ID | |
+|:-:|:-:|
+| PRF1 | Toimittava hyvin myös huonommilla alustoilla. |
+| PRF2 | Toimittava ilman suurempia viiveitä. |
 
 ### Luotettavuus?
-
-* Täytyy toimia monen käyttäjän samanaikaisen käytön aikana.
-* Toimittava jatkuvasti, kellon ympäri.
-* Varmuuskopiointi säännöllisin väliajoin.
+| ID | |
+|:-:|:-:|
+| RLB1 | Täytyy toimia monen käyttäjän samanaikaisen käytön aikana. |
+| RLB2 | Toimittava jatkuvasti, kellon ympäri. |
+| RLB3 | Varmuuskopiointi säännöllisin väliajoin.|
 
 ### Tietoturva?
-
-* Salattuyhteys.
-* Tiedostot tarkistettava haittaohjelmilta.
-* Osallisten tietojen muokkaaminen vain Jamkin verkossa.
-* Kaksivaiheinen todennus
+| ID | |
+|:-:|:-:|
+| SEC1 | Salattuyhteys. |
+| SEC2 | Tiedostot tarkistettava haittaohjelmilta. |
+| SEC3 | Osallisten tietojen muokkaaminen vain Jamkin verkossa. |
+| SEC4 | Kaksivaiheinen todennus. |
 
 ### Käytettävyys
-
-* Käyttöliittymä selkeä ja helppokäyttöinen.
+| ID | |
+|:-:|:-:|
+| USG | Käyttöliittymä selkeä ja helppokäyttöinen. |
 
 ## Palvelu MockUp-prototyyppi
 
