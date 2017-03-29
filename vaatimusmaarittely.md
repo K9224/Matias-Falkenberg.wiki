@@ -13,7 +13,7 @@
 * [Palvelu MockUp](#palvelu-mockup-prototyyppi)
 * [Tärkeimmät ominaisuudet](#tärkeimmät-tunnistetut-ominaisuudet-features)
 * [Testaus ja laadunvarmistus](#testauksen-vaatimukset-testing-requirements)
-* [Lähteet]()
+* [Lähteet](#lähteet)
 
 ## Johdatus
 
