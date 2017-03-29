@@ -16,6 +16,11 @@ Järjestelmä kuittaa opinnäytetyön saapuneeksi.
 
 Kuittaus osuus toimii moitteettomasti.
 
+### Lähde testille.
+
+Että kaikki osapuolet varmasti saavat tietää työn saapumisesta järjestelmään.
+
+* TV3 - Tulee ilmoittaa, jos tarkastusta ei tule tietyssä ajassa, ettei työ jää roikkumaan.
 
 ## Alkutilanne (Pre-state)
 
