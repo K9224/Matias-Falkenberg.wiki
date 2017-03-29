@@ -9,7 +9,7 @@
 * [Asiakaspolku](#asiakaspolku-customer-journey)
 * [Yleinen käyttötapaus](#yleiset-käyttötapaukset-general-use-cases)
 * [Yleiset toiminnalliset vaatimukset](#palveluun-liittyvät-toiminnalliset-vaatimukset-functional-requirements)
-* [Yleiset ei-toiminnalliset vaatimukset]()
+* [Yleiset ei-toiminnalliset vaatimukset](#palveluun-liittyvät-ei-toiminnalliset-vaatimukset-non-functional-requirements)
 * [Palvelu MockUp]()
 * [Tärkeimmät ominaisuudet]()
 * [Julkaisun suunnitelma]()
