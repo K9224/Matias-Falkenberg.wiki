@@ -64,16 +64,16 @@ Eemeli Cunttunen, opiskelija, on Tehnyt opinnäytetyönsä ja palauttaa työnsä
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 |:-:|:-:|
-|TV1| Palvelu hyödyntää Jamk:in tunnuksia. |
-|TV2| Tallennus mahdollisuus myöhempää jatkamista varten. |
-|TV3| Tulee ilmoittaa, jos tarkastusta ei tule tietyssä ajassa, ettei työ jää roikkumaan |
-|TV4| Opiskelijan tulee antaa opinnäytetyön tilaajan tiedot |
-|TV5| Opiskelijan tulee antaa vertaisarvioijan tiedot. |
-|TV6| Koulutusvastaava pystyy muokkaamaan arvioiden ja vertaisarvijoijan tietoja, jos eivät jostain syystä kykenekkään osallistumaan. |
-|TV6| Työ pitää pystyä poistamaan järjestelmästä tarvittaessa. |
-|TV7| Työ täytyy pystyä lukemaan järjestelmästä ilman lataamista. |
-|TV8| Sovelluksen tulee hyväksyä opiskelijoilta tiedostoina vain dokumentteja. |
-|TV9| Arvosanojen keskiarvo kahden desimaalin tarkkuudella. |
+| TV1 | Palvelu hyödyntää Jamk:in tunnuksia. |
+| TV2 | Tallennus mahdollisuus myöhempää jatkamista varten. |
+| TV3 | Tulee ilmoittaa, jos tarkastusta ei tule tietyssä ajassa, ettei työ jää roikkumaan |
+| TV4 | Opiskelijan tulee antaa opinnäytetyön tilaajan tiedot |
+| TV5 | Opiskelijan tulee antaa vertaisarvioijan tiedot. |
+| TV6 | Koulutusvastaava pystyy muokkaamaan arvioiden ja vertaisarvijoijan tietoja, jos eivät jostain syystä kykenekkään osallistumaan. |
+| TV6 | Työ pitää pystyä poistamaan järjestelmästä tarvittaessa. |
+| TV7 | Työ täytyy pystyä lukemaan järjestelmästä ilman lataamista. |
+| TV8 | Sovelluksen tulee hyväksyä opiskelijoilta tiedostoina vain dokumentteja. |
+| TV9 | Arvosanojen keskiarvo kahden desimaalin tarkkuudella. |
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
 
