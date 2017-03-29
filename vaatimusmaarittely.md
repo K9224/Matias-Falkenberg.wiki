@@ -8,7 +8,7 @@
 * [Sidosryhmäkuva](#sidosryhmäkuva-stakeholder-map)
 * [Asiakaspolku](#asiakaspolku-customer-journey)
 * [Yleinen käyttötapaus](#yleiset-käyttötapaukset-general-use-cases)
-* [Yleiset toiminnalliset vaatimukset]()
+* [Yleiset toiminnalliset vaatimukset](#palveluun-liittyvät-toiminnalliset-vaatimukset-functional-requirements)
 * [Yleiset ei-toiminnalliset vaatimukset]()
 * [Palvelu MockUp]()
 * [Tärkeimmät ominaisuudet]()
