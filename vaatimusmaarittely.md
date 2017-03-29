@@ -63,8 +63,8 @@ Eemeli Cunttunen, opiskelija, on Tehnyt opinnäytetyönsä ja palauttaa työnsä
 ![](http://i.imgur.com/RrBwiyM.png)
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
-
-|Palvelu hyödyntää Jamk:in tunnuksia.|
+|:-:|
+| Palvelu hyödyntää Jamk:in tunnuksia.|
 | Tallennus mahdollisuus myöhempää jatkamista varten.|
 | Tulee ilmoittaa, jos tarkastusta ei tule tietyssä ajassa, ettei työ jää roikkumaan|
 | Opiskelijan tulee antaa opinnäytetyön tilaajan tiedot|
